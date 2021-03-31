@@ -1,0 +1,27 @@
+SCoPEx now depends on the Open Dynamics Engine library (ODE). [Wiki](http://ode.org/wiki/), [Official Website](http://www.ode.org/)
+
+The source for ODE is in git at [Bitbucket](https://bitbucket.org/odedevs/ode/src/master/).
+If you have an Atlassian login, you can create an account using that (or probably even if you don't).
+
+To build ODE:
+- $ mkdir -p SW/ode
+- $ cd SW/ode
+- $ git clone git@bitbucket.org:odedevs/ode.git git
+- $ mkdir build-ode
+- $ cd build-ode
+- $ cmake -DODE_WITH_DEMOS=OFF -DODE_WITH_TESTS=OFF ../git
+- $ make
+- $ sudo make install
+
+Then to download and build the SCoPEx instrument software itself:
+- $ /usr/local/sbin/mkexpdir scopex
+- $ cd /home/scopex
+- $ git clone git@github.com:nthallen/KK-SCoPEx.git src
+- $ cd src/TM
+- $ appgen scopex.spec
+- $ distribute
+
+To build to the simulator spec:
+- $ make clean-dist
+- $ appgen scopexsim.spec
+- $ distribute
