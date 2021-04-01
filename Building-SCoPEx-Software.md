@@ -7,6 +7,11 @@ To build ODE:
 - $ mkdir -p SW/ode
 - $ cd SW/ode
 - $ git clone git@bitbucket.org:odedevs/ode.git git
+  - \# Alternative for building under Cygwin:
+  - $ git clone git@bitbucket.org:nthallen/ode.git git
+  - $ cd git
+  - $ git checkout master_nta
+  - $ cd ..
 - $ mkdir build-ode
 - $ cd build-ode
 - $ cmake -DODE_WITH_DEMOS=OFF -DODE_WITH_TESTS=OFF ../git
