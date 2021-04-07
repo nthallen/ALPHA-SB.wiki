@@ -20,7 +20,7 @@ To build ODE:
 - $ cd build-ode
 - $ cmake -DODE_WITH_DEMOS=OFF -DODE_WITH_TESTS=OFF ../git
 - $ make
-- $ sudo make install
+- $ sudo make install  # or drop the 'sudo' under Cygwin
 
 Then to download and build the SCoPEx instrument software itself:
 - $ /usr/local/sbin/mkexpdir scopex
