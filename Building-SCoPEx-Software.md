@@ -3,12 +3,16 @@ SCoPEx now depends on the Open Dynamics Engine library (ODE). [Wiki](http://ode.
 The source for ODE is in git at [Bitbucket](https://bitbucket.org/odedevs/ode/src/master/).
 If you have an Atlassian login, you can create an account using that (or probably even if you don't).
 
+I have created a fork at [Bitbucket](https://bitbucket.org/nthallen/ode/src/master/), which you should use for the time being if you are building under Cygwin.
+
 To build ODE:
 - $ mkdir -p SW/ode
 - $ cd SW/ode
 - $ git clone git@bitbucket.org:odedevs/ode.git git
   - \# Alternative for building under Cygwin:
   - $ git clone git@bitbucket.org:nthallen/ode.git git
+    - $ # Alternately use HTTPS:
+    - $ git clone https://bitbucket.org/nthallen/ode.git
   - $ cd git
   - $ git checkout master_nta
   - $ cd ..
