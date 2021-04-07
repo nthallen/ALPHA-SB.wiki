@@ -12,7 +12,7 @@ To build ODE:
   - \# Alternative for building under Cygwin:
   - $ git clone git@bitbucket.org:nthallen/ode.git git
     - $ # Alternately use HTTPS:
-    - $ git clone https://bitbucket.org/nthallen/ode.git
+    - $ git clone https://bitbucket.org/nthallen/ode.git git
   - $ cd git
   - $ git checkout master_nta
   - $ cd ..
